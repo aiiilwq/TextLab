@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Cache directory for temporary files -->
+    <cache-path
+        name="shared_images"
+        path="." />
+
+    <!-- External files directory -->
+    <external-path
+        name="external_files"
+        path="." />
+
+    <!-- External media directory -->
+    <external-files-path
+        name="external_media"
+        path="Pictures" />
+
+    <!-- For Android 10+ scoped storage -->
+    <external-media-path
+        name="external_media_images"
+        path="Pictures" />
+</paths>
